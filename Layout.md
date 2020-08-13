@@ -13,5 +13,5 @@ Read more about the process on the [Integration Guide with Narratives](https://b
 
 Access a base list of elements for your account with the use of our [Narrative JSON Schema](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/57573551/Layout+Blocks+-+JSON+Schemas+Resource+1+-+Basis) confluence page.
 
-For more advanced structures - check the [extended list confluence page](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/57672337/Layout+Blocks+-+JSON+Schemas+Resource+1+-+Extended).
+For more advanced structures - check the [extended list](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/57672337/Layout+Blocks+-+JSON+Schemas+Resource+1+-+Extended).
 
