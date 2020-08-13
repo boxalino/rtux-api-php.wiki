@@ -1,1 +1,0 @@
-# Intelligence Admin (IA) Layout Block & Narratives definition
