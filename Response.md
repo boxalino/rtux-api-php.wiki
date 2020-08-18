@@ -16,3 +16,7 @@ At the moment of release, there are the following response accessors used for th
 8. bx-facets     : the [facets collection interface](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/AccessorFacetModelInterface.php) that processes the facets as a collection
 9. bx-hits       : definition to manage the products returned collection
 10.bx-acQueries  : definition to manage the list of autocomplete textual suggestions
+
+
+Within the repository are available [abstract context definition and listing elements](https://github.com/boxalino/rtux-api-php/tree/master/src/Framework/Content) that can be integrated in client project if they fit their strategy.
+
