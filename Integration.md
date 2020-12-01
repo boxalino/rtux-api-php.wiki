@@ -7,4 +7,4 @@ A series of dependencies have to be declared & implemented in order for the libr
 There are available integrations for:
 * Magento 2 https://github.com/boxalino/rtux-magento2 / https://github.com/boxalino/rtux-integration-magento2/
 * Shopware 6 https://github.com/boxalino/rtux-shopware / https://github.com/boxalino/rtux-integration-shopware
-* Stand-alone application (upon request)
+* Stand-alone application https://github.com/boxalino/rtux-integration-php
