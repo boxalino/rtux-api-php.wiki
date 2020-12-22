@@ -2,8 +2,8 @@ The Boxalino Intelligence Admin is the control panel for optimization and integr
 In order to access it, please log in by accessing the [Boxalino Intelligence page](https://intelligence.bx-cloud.com/#)
 
 ## Intelligence Admin (IA)
-### TPO
-In order to create a narrative or define a context, a TPO must exist with the given name (ex: search, navigation, related, home, etc)
+### WPO
+In order to create a narrative or define a context, a WPO (widget) must exist with the given name (ex: search, navigation, related, home, etc)
 
 
 ### Layout Blocks
