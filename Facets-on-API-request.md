@@ -29,8 +29,16 @@ When there is a selected category ID as facet, in the API request there will be:
 - the "categories" facet request
 
 ### Selected facets
-The facets with are store properties or have the Boxalino (configured) prefix, can be added as selected facets (as seen [here](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ListingContextAbstract.php#L30) ).
+The facets which are store properties or have the Boxalino (configured) prefix, can be added as selected facets (as seen [here](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ListingContextAbstract.php#L30) ).
 
 Selected values are added as a list of string values.
 
 
+## Configurations
+1. Define the facets values delimiter with the help of the [`abstract public function getFilterValuesDelimiter() : string;`](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ListingContextAbstract.php#L138)
+2. Define some system parameters that can be ignoed with the help of the [`abstract public function getSystemParameters() : array;`](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ListingContextAbstract.php#L145)
+3. Define the store filterable properties with the help of `abstract public function getFilterablePropertyNames() : array;`
+4. Enable the request for "categories" facet with `$this->addCategoriesFilter(true)`
+5. Activate for the facet ID correlation to be used as selected value with `$this->addFilterByFacetOptionId(true)`
+6. Change the facet correlation that is used as selected value with `$this->addFilterByFacetValueKey(<correlation property name>)`
+7. 
