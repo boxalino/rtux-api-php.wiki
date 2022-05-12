@@ -1,6 +1,6 @@
 Facets can be part of the API request or configured with the "**force include**" option in Boxalino`s Intelligence Admin.
 
-### Facet Definition 
+## Facet Definition 
 In the rtux-api-php library, there is a [FacetDefinition](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Request/Parameter/FacetDefinition.php) helper that will assist in adding facets to the API request:
 1. generic facets [`public function add()`](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Request/Parameter/FacetDefinition.php#L82)
 2. range facets (with selected values) [`public function addRange()`](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Request/Parameter/FacetDefinition.php#L52)
@@ -9,7 +9,7 @@ In the rtux-api-php library, there is a [FacetDefinition](https://github.com/box
 > Read the Confluence documentation on API structure for facets [here](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8749643/Narrative+API+-+Technical+Reference#Facets-Request-Parameters)
 
 
-### Add selected facets from URL / request
+## Add selected facets from URL / request
 The base context for facet-views is the [ListingContextAbstract](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ListingContextAbstract.php) sample.
 
 > As a rule, only store product properties & Boxalino properties must be allowed as facets in the API request. For this purpose, when parsing the request - there is a check on the URL parameters which can be set as facets and which not.
