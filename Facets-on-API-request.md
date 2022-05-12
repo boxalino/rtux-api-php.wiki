@@ -41,4 +41,7 @@ Selected values are added as a list of string values.
 4. Enable the request for "categories" facet with `$this->addCategoriesFilter(true)`
 5. Activate for the facet ID correlation to be used as selected value with `$this->addFilterByFacetOptionId(true)`
 6. Change the facet correlation that is used as selected value with `$this->addFilterByFacetValueKey(<correlation property name>)`
-7. 
+7. Redefine the default filters by rewriting the `protected function addFilters(RequestInterface $request) : void` (default found [here](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ContextAbstract.php)
+8. Add a default sort option for the view (ex: new, in sale, etc) with the help of `public function addSort(RequestInterface $request) : void` (default found [here](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ContextAbstract.php))
+9. Define the facet value correlation name with the help of `$this->setFacetValueCorrelation(<correlation name>)`
+10.Define the data index fields prefix (if any) with the help of `$this->addDiFieldPrefix("products_")` (ex: for integrations via old DI)
